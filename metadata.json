@@ -1,0 +1,6 @@
+{
+  "name": "DJNRMHS Hospital Payroll & Benefits System",
+  "description": "Hospital Payroll and Benefits Management System with AI-Assisted Payroll Anomaly Detection for Dr. Jose N. Rodriguez Memorial Hospital and Sanitarium (DJNRMHS Tala, Caloocan City).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
